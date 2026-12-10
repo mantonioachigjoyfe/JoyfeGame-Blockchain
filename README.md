@@ -23,9 +23,9 @@ Proyecto de desarrollo e integración de contratos inteligentes en **Solidity** 
 | Fase | Descripción | Captura |
 | :--- | :--- | :--- |
 | **01** | Compilación de `JoyfeWhitelist`, `JoyfeToken` y `JoyfeGame` en Remix IDE | ![01](Evidencias/01_compilacion_remix.png) |
-| **02** | Despliegue de `JoyfeWhitelist` en Sepolia | ![02](Evidencias/02_deploy_whitelist.png) |
-| **03** | Despliegue de `JoyfeToken` en Sepolia | ![03](Evidencias/03_deploy_token.png) |
-| **04** | Despliegue de `JoyfeGame` en Sepolia | ![04](Evidencias/04_deploy_game.png) |
+| **02** | Despliegue de `JoyfeWhitelist` en Sepolia | ![02](Evidencias/02_deploy_JoyfeWhitelist.png) |
+| **03** | Despliegue de `JoyfeToken` en Sepolia | ![03](Evidencias/03_deploy_JoyfeToken.png) |
+| **04** | Despliegue de `JoyfeGame` en Sepolia | ![04](Evidencias/04_deploy_JoyfeGame.png) |
 | **05** | Enlace de permisos entre contratos (`setJoyfeGame` y `setMinter`) | ![05](Evidencias/05_enlace_permisos.png) |
 | **06** | Código fuente de `JoyfeWhitelist` verificado en Sepolia Etherscan | ![06](Evidencias/06_etherscan_whitelist.png) |
 | **07** | Código fuente de `JoyfeToken` verificado en Sepolia Etherscan | ![07](Evidencias/07_etherscan_token.png) |
